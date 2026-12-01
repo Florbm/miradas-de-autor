@@ -1,0 +1,831 @@
+main {
+  padding: clamp(24px, 6vw, 96px);
+}
+
+h1 {
+  margin: 0;
+  color: #f00;
+  text-transform: uppercase;
+  font-family: 'Syncopate', sans-serif;
+  font-size: clamp(2.5rem, 9vw, 9rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+p {
+  max-width: 25ch;
+  margin: 1.5rem 0 0;
+  font-family: 'Italiana', serif;
+  font-size: clamp(1.5rem, 3vw, 3rem);
+}
+
+.cabecera {
+  padding: 16px clamp(24px, 6vw, 96px);
+  border-bottom: 1px solid #000;
+}
+
+.cabecera nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: clamp(12px, 3vw, 32px);
+}
+
+.cabecera button {
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #000;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.cabecera button[aria-current="page"] {
+  border-bottom-color: #f00;
+}
+
+.cabecera button:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+@media (max-width: 620px) {
+  .cabecera nav {
+    flex: 1 0 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .cabecera nav button {
+    min-height: 44px;
+    font-size: clamp(.875rem, 3.8vw, 1.125rem);
+  }
+}
+
+.portada {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 2vw;
+}
+
+.portada h1 {
+  font-size: clamp(2rem, 4.5vw, 5rem);
+}
+
+.portada-imagen {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 65vh, 720px);
+  object-fit: cover;
+  clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+@media (max-width: 760px) {
+  .portada {
+    grid-template-columns: 2fr 3fr;
+    gap: 2rem;
+  }
+
+  .portada-imagen {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    clip-path: none;
+  }
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin: 2rem 0;
+}
+
+.controles label {
+  display: grid;
+  gap: 0.35rem;
+  font: 400 1.2rem 'Bebas Neue', sans-serif;
+}
+
+.controles input,
+.controles select {
+  padding: 0.55rem;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: #fff;
+  color: #000;
+  font: inherit;
+}
+
+.lista-peliculas {
+  padding: 0;
+  list-style: none;
+}
+
+.lista-peliculas li {
+  padding: 1rem 0;
+  border-top: 1px solid #000;
+}
+
+.lista-peliculas h2 {
+  margin: 0 0 0.3rem;
+  font: 400 clamp(1.8rem, 4vw, 3rem) 'Italiana', serif;
+}
+
+.lista-peliculas span {
+  font: 400 1.1rem 'Bebas Neue', sans-serif;
+}
+
+.cabecera,
+.pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 14px clamp(18px, 4vw, 72px);
+}
+
+.cabecera {
+  border-bottom: 0;
+}
+
+:root {
+  --rojo-marca: #f00;
+  --tipografia-marca: 'Syncopate', sans-serif;
+}
+
+.cabecera .monograma,
+.apertura h1,
+.ficha-editorial h1 {
+  color: var(--rojo-marca);
+  font-family: var(--tipografia-marca);
+}
+
+.cabecera .monograma {
+  font-size: 1.375rem;
+  letter-spacing: -.045em;
+}
+
+main:has(.ficha-editorial) {
+  padding: 0;
+  background: #fff;
+  color: #000;
+}
+
+.ficha-editorial {
+  --margen-editorial: clamp(18px, 4vw, 72px);
+  padding-block: .75rem clamp(2rem, 5vw, 5rem);
+}
+
+.ficha-editorial > button {
+  margin-inline-start: var(--margen-editorial);
+}
+
+.encabezado-editorial {
+  margin: 1.3rem var(--margen-editorial) clamp(1.5rem, 3vw, 2.75rem);
+}
+
+.ficha-editorial .encabezado-editorial h1 {
+  margin: 0;
+  color: var(--rojo-marca);
+  font-size: clamp(1.9rem, 6.4vw, 7rem);
+  overflow-wrap: anywhere;
+}
+
+.encabezado-editorial p {
+  max-width: none;
+  margin: .55rem 0 0;
+  font-size: clamp(1rem, 2vw, 1.6rem);
+}
+
+.triptico {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.triptico-2 { grid-template-columns: 2fr 1fr; }
+.triptico-1 { grid-template-columns: 1fr; }
+
+.triptico li {
+  min-width: 0;
+  height: clamp(225px, 30vw, 520px);
+  background: #181818;
+}
+
+.triptico img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--encuadre);
+}
+
+.lectura-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: start;
+  margin: clamp(1.5rem, 4vw, 3.5rem) var(--margen-editorial) 0;
+}
+
+.lectura-editorial h2 {
+  margin: 0;
+  font: 400 1.35rem 'Bebas Neue', sans-serif;
+}
+
+.lectura-editorial p {
+  max-width: 60ch;
+  margin-top: .45rem;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.lectura-editorial small {
+  display: inline-block;
+  margin-top: .55rem;
+}
+
+.creditos-editoriales {
+  margin: 0;
+  padding-inline-start: clamp(1rem, 3vw, 3rem);
+  border-inline-start: 1px solid #777;
+}
+
+.ficha-editorial .creditos-editoriales dd {
+  margin: .25rem 0 1.1rem;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+}
+
+.corchete-editorial {
+  position: relative;
+  border-left: 1px solid var(--rojo-marca);
+}
+
+.corchete-editorial::before,
+.corchete-editorial::after {
+  position: absolute;
+  left: 0;
+  width: 10px;
+  height: 1px;
+  background: var(--rojo-marca);
+  content: '';
+}
+
+.corchete-editorial::before { top: 0; }
+.corchete-editorial::after { bottom: 0; }
+
+.forma-de-mirar {
+  margin-top: 24px;
+  padding: 4px 0 4px 16px;
+  background: #fff;
+  color: #000;
+}
+
+main:has(.pagina-informativa) {
+  padding: clamp(2.25rem, 6vw, 6rem) clamp(18px, 4vw, 72px);
+  background: #fff;
+  color: #000;
+}
+
+.pagina-informativa .rotulo-informativo {
+  margin: 0 0 .75rem;
+  font: 400 1.25rem 'Bebas Neue', sans-serif;
+}
+
+.acerca-de {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.acerca-de h1,
+.contacto h1,
+.formulario-contacto h1 {
+  color: var(--rojo-marca);
+  font: 400 clamp(1.5rem, 3.65vw, 3.75rem) / 1.08 var(--tipografia-marca);
+}
+
+.acerca-de h1 {
+font-size: clamp(2rem, 5.1vw, 4.25rem);
+line-height: 1.02;}
+
+.diptico-acerca-de {
+  display: grid;
+  gap: .75rem;
+}
+
+.diptico-acerca-de figure { margin: 0; }
+
+.diptico-acerca-de img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.diptico-acerca-de figcaption {
+  padding-top: .2rem;
+  font: .8rem/1.35 Georgia, 'Times New Roman', serif;
+}
+
+.pagina-informativa a { color: inherit; }
+
+.texto-informativo p,
+.contacto .texto-informativo {
+  max-width: 60ch;
+  margin-top: 1rem;
+  font: 400 clamp(1.125rem, 1.6vw, 1.25rem) / 1.5 Georgia, 'Times New Roman', serif;
+}
+
+.acerca-de .texto-informativo { margin-top: 1.5rem; }
+
+.contacto {
+  padding-bottom: clamp(6rem, 17vw, 15rem);
+}
+
+.contacto h1 {
+  color: #000;
+  font-size: clamp(1.65rem, 5vw, 5rem);
+}
+
+.contacto .contacto-correo {
+  display: inline-block;
+  color: var(--rojo-marca);
+  margin-top: 1.5rem;
+  font: 400 1rem/1.5 system-ui, sans-serif;
+}
+
+main:has(.contacto, .formulario-contacto) + .pie {
+  border-top-color: var(--rojo-marca);
+}
+
+.formulario-contacto .volver-contacto {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  font: 400 1.125rem 'Bebas Neue', sans-serif;
+}
+
+.formulario-contacto form {
+  max-width: 36rem;
+  margin-top: 1.5rem;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.formulario-contacto fieldset {
+  display: grid;
+  gap: .85rem;
+  min-inline-size: 0;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+
+.formulario-contacto label {
+  display: grid;
+  gap: .3rem;
+}
+
+.formulario-contacto :is(input, textarea) {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #555;
+  border-radius: 0;
+  padding: .6rem;
+  background: #fff;
+  color: #000;
+  font: inherit;
+}
+
+.formulario-contacto textarea { resize: vertical; }
+
+.formulario-contacto button {
+  justify-self: start;
+  border: 0;
+  padding: .75rem 0;
+  background: transparent;
+  color: var(--rojo-marca);
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 560px) {
+  .acerca-de {
+    grid-template-columns: 1fr;
+    row-gap: 1.5rem;
+  }
+}
+
+.forma-de-mirar h2 {
+  color: var(--rojo-marca);
+  font: 400 16px 'Bebas Neue', sans-serif;
+  text-transform: uppercase;
+}
+
+.forma-de-mirar .forma-de-mirar-pista {
+  margin: 4px 0 0;
+  font: 400 18px / 1.5 'Italiana', serif;
+}
+
+.forma-de-mirar .forma-de-mirar-pregunta {
+  margin: 6px 0 0;
+  font: italic 400 19px / 1.5 Georgia, "Times New Roman", serif;
+}
+
+@media (max-width: 560px) {
+  .triptico { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .triptico li { height: auto; aspect-ratio: 4 / 3; }
+  .triptico li:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+  .triptico-2 li:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+  .lectura-editorial { grid-template-columns: 1fr; }
+  .forma-de-mirar .forma-de-mirar-pregunta { font-size: 18px; }
+  .creditos-editoriales {
+    padding: 1rem 0 0;
+    border-inline-start: 0;
+    border-top: 1px solid #777;
+  }
+}
+
+main.inicio {
+  padding: 0;
+}
+
+.apertura {
+  --tamano-titulo-portada: clamp(2.75rem, 8.8vw, 10rem);
+  padding: clamp(48px, 7vw, 112px) clamp(18px, 4vw, 72px)
+           clamp(32px, 4vw, 64px);
+}
+
+.apertura h1 {
+  margin: 0;
+  font: 400 var(--tamano-titulo-portada) / 0.98 var(--tipografia-marca);
+}
+
+.apertura p {
+  max-width: 42ch;
+  margin: 18px 0 0;
+  color: #000;
+  font: 400 clamp(1.3rem, 2.2vw, 2.1rem) / 1.3 'Italiana', serif;
+  margin-inline-start: calc(var(--tamano-titulo-portada) * .109375 - .0625em);
+}
+
+.franja-cine {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  min-height: clamp(260px, 34vw, 530px);
+  padding: clamp(18px, 3.5vw, 60px);
+  border: 0;
+  border-radius: 0;
+  background-color: #181818;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.franja-persona {
+  position: relative;
+}
+
+.franja-persona-imagen {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 6%;
+}
+
+.franja-persona .franja-rotulo {
+  position: relative;
+}
+
+@media (max-width: 560px) {
+  .franja-persona-imagen {
+    object-position: 42% top;
+  }
+}
+
+.franja-rotulo {
+  display: grid;
+  gap: 5px;
+  padding: 8px 12px;
+  background: rgb(0 0 0 / 70%);
+}
+
+.franja-titulo {
+  font: 400 clamp(1.7rem, 3vw, 3.4rem) / 1.1 'Italiana', serif;
+}
+
+.franja-credito {
+  font: 400 1rem / 1.2 'Bebas Neue', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+.franja-cine:hover .franja-titulo,
+.barra-explorar:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.franja-cine:focus-visible,
+.barra-explorar:focus-visible {
+  outline: 3px solid white;
+  outline-offset: -6px;
+}
+
+.barra-explorar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: clamp(82px, 12vw, 175px);
+  padding: 12px clamp(18px, 4vw, 64px);
+  border: 0;
+  text-align: left;
+  font: 400 clamp(1.6rem, 4vw, 4rem) / 1.1 'Italiana', serif;
+  cursor: pointer;
+}
+
+.barra-peliculas {
+  background: #f00;
+  color: #000;
+}
+
+.barra-creadores {
+  background: #000;
+  color: #fff;
+}
+
+.pie {
+  border-top: 1px solid #000;
+  background: #fff;
+  color: #555;
+  font: 400 .875rem/1.4 system-ui, sans-serif;
+}
+
+@media (max-width: 560px) {
+  .controles-exploracion {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.abrir-ficha,
+.ficha-pelicula > button {
+  border: 0;
+  padding: 8px 0;
+  background: transparent;
+  color: #000;
+  text-align: left;
+  cursor: pointer;
+}
+
+.abrir-ficha {
+  font: inherit;
+}
+
+.abrir-ficha:hover,
+.ficha-pelicula > button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.ficha-pelicula > button,
+.ficha-pelicula dt {
+  font: 400 1.15rem 'Bebas Neue', sans-serif;
+}
+
+.ficha-pelicula h1 {
+  margin: 24px 0;
+  font-size: clamp(2rem, 6vw, 6rem);
+}
+
+.ficha-pelicula dd {
+  margin: 4px 0 20px;
+  font: 400 1.6rem 'Italiana', serif;
+}
+html:has(.catalogo) {
+  scrollbar-gutter: stable;
+}
+
+main:has(.catalogo) {
+  --fondo-catalogo: #f00;
+  background: var(--fondo-catalogo);
+}
+
+.catalogo .controles input,
+.catalogo .controles select {
+  background: var(--fondo-catalogo);
+}
+
+.catalogo .controles :is(input, select):focus {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+.catalogo h1,
+.interior-creadores h1 {
+  color: inherit;
+}
+
+.grilla-peliculas,
+.grilla-creadores {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grilla-peliculas {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+}
+
+.tarjeta-pelicula,
+.tarjeta-creador,
+.enlace-ficha {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.tarjeta-pelicula {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #181818;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.tarjeta-pelicula span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1.05rem .55rem .4rem;
+  background: linear-gradient(transparent, rgb(0 0 0 / .8) 45%, rgb(0 0 0 / .92));
+  color: #fff;
+  font: 400 clamp(.9rem, 2vw, 1.3rem)/1.05 'Bebas Neue', sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta-pelicula:focus-visible {
+  z-index: 1;
+  outline: 2px solid #fff;
+  outline-offset: -3px;
+}
+
+.tarjeta-pelicula img,
+.retrato img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.retrato-ficha {
+  min-width: 0;
+  margin: 0;
+}
+
+.retrato-ficha figcaption {
+  margin-top: .35rem;
+  font: 400 .75rem/1.35 system-ui, sans-serif;
+}
+
+.retrato-ficha a {
+  color: inherit;
+}
+
+.enlace-ficha {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.interior-creadores {
+  background: #000;
+  color: #fff;
+}
+
+.grilla-creadores {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.retrato {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background: #202020;
+}
+
+.retrato img {
+  filter: grayscale(1);
+  object-position: var(--posicion-retrato, center 30%);
+  transform: scale(var(--escala-retrato, 1));
+  transform-origin: var(--origen-retrato, center);
+}
+
+.tarjeta-creador span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1rem .6rem .55rem;
+  background: linear-gradient(transparent, #000 75%);
+  color: #fff;
+  font: 400 1rem 'Bebas Neue', sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.interior-creadores .ficha-pelicula > button,
+.interior-creadores .abrir-ficha {
+  color: inherit;
+  border-color: currentColor;
+}
+
+.interior-creadores .lista-peliculas li {
+  border-color: #666;
+}
+
+.encabezado-creador {
+  display: grid;
+  grid-template-columns: minmax(90px, 210px) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 3rem);
+  align-items: end;
+  margin: 2rem 0;
+}
+
+.encabezado-creador h1 {
+  font-size: clamp(1.25rem, 5vw, 5rem);
+  overflow-wrap: anywhere;
+}
+
+.encabezado-creador p,
+.biografia-creador {
+  max-width: 65ch;
+  font: 400 1.1rem/1.55 system-ui, sans-serif;
+}
+
+.fuente-creador {
+  display: inline-block;
+  margin-top: .5rem;
+  color: inherit;
+  font: 400 .875rem system-ui, sans-serif;
+}
+
+.fotograma-creador {
+  margin: 3rem 0 0;
+  max-width: 1100px;
+}
+
+.fotograma-creador img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fotograma-creador figcaption {
+  margin-top: .6rem;
+  font: 400 1.1rem 'Bebas Neue', sans-serif;
+}
+
+@media (max-width: 900px) {
+  .grilla-creadores { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .grilla-peliculas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grilla-creadores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .85rem;
+  }
+
+  .controles label,
+  .controles input,
+  .controles select {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .encabezado-creador {
+    grid-template-columns: minmax(80px, 36%) minmax(0, 1fr);
+  }
+}

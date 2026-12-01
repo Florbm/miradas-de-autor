@@ -1,0 +1,381 @@
+[
+  {
+    "id": "fallen-angels",
+    "tmdbId": 11220,
+    "estreno": 1995,
+    "titulo": "Fallen Angels",
+    "direccion": "Wong Kar-wai",
+    "sensibilidades": ["Poética y sensorial", "Experimental"],
+    "portada": {
+      "sensibilidad": "Poética y sensorial",
+      "imagen": "/images/portada.jpg",
+      "posicion": "center"
+    }
+  },
+  {
+    "id": "stalker",
+    "tmdbId": 1398,
+    "estreno": 1979,
+    "verificacionTMDB": {"direccion": "Andrei Tarkovsky"},
+    "titulo": "Stalker",
+    "direccion": "Andréi Tarkovski",
+    "sensibilidades": ["Contemplativa", "Existencial"],
+    "portada": {
+      "sensibilidad": "Contemplativa",
+      "imagen": "/images/stalker.jpg",
+      "posicion": "center"
+    }
+  },
+  {
+    "id": "paris-texas",
+    "tmdbId": 655,
+    "estreno": 1984,
+    "titulo": "Paris, Texas",
+    "direccion": "Wim Wenders",
+    "sensibilidades": ["Contemplativa", "Existencial"],
+    "portada": {
+      "sensibilidad": "Existencial",
+      "imagen": "/images/paris-texas.jpg",
+      "posicion": "center"
+    }
+  },
+  {
+    "id": "el-espejo",
+    "tmdbId": 1396,
+    "estreno": 1975,
+    "verificacionTMDB": {"direccion": "Andrei Tarkovsky", "titulo": "Mirror"},
+    "titulo": "El espejo",
+    "direccion": "Andréi Tarkovski",
+    "sensibilidades": ["Onírica y simbólica", "Poética y sensorial"],
+    "portada": {
+      "sensibilidad": "Onírica y simbólica",
+      "imagen": "/images/el-espejo.jpg",
+      "posicion": "center"
+    }
+  },
+  {
+    "id": "cuentos-de-tokio",
+    "tmdbId": 18148,
+    "estreno": 1953,
+    "verificacionTMDB": {"direccion": "Yasujirō Ozu", "titulo": "Tokyo Story"},
+    "titulo": "Cuentos de Tokio",
+    "direccion": "Yasujirō Ozu",
+    "sensibilidades": ["De lo cotidiano", "Contemplativa"]
+  },
+  {
+    "id": "la-jetee",
+    "tmdbId": 662,
+    "estreno": 1962,
+    "titulo": "La Jetée",
+    "direccion": "Chris Marker",
+    "sensibilidades": ["Experimental", "Onírica y simbólica"]
+  },
+  {
+    "id": "tres-colores-rojo",
+    "tmdbId": 110,
+    "estreno": 1994,
+    "verificacionTMDB": {"titulo": "Three Colors: Red"},
+    "titulo": "Tres colores: Rojo",
+    "direccion": "Krzysztof Kieślowski",
+    "sensibilidades": ["Existencial", "De lo cotidiano"]
+  },
+  {
+    "id": "only-lovers-left-alive",
+    "tmdbId": 152603,
+    "estreno": 2013,
+    "titulo": "Only Lovers Left Alive",
+    "direccion": "Jim Jarmusch",
+    "sensibilidades": ["Poética y sensorial", "Existencial"]
+  },
+  {
+    "id": "paterson",
+    "tmdbId": 370755,
+    "estreno": 2016,
+    "titulo": "Paterson",
+    "direccion": "Jim Jarmusch",
+    "sensibilidades": ["De lo cotidiano", "Contemplativa"]
+  },
+  {
+    "id": "coffee-and-cigarettes",
+    "tmdbId": 883,
+    "estreno": 2004,
+    "titulo": "Coffee and Cigarettes",
+    "direccion": "Jim Jarmusch",
+    "sensibilidades": ["De lo cotidiano", "Experimental"]
+  },
+  {
+    "id": "the-limits-of-control",
+    "tmdbId": 8284,
+    "estreno": 2009,
+    "titulo": "The Limits of Control",
+    "direccion": "Jim Jarmusch",
+    "sensibilidades": ["Contemplativa", "Experimental"]
+  },
+  {
+    "id": "broken-flowers",
+    "tmdbId": 308,
+    "estreno": 2005,
+    "titulo": "Broken Flowers",
+    "direccion": "Jim Jarmusch",
+    "sensibilidades": ["Existencial", "De lo cotidiano"]
+  },
+  {
+    "id": "las-alas-del-deseo",
+    "tmdbId": 144,
+    "estreno": 1987,
+    "titulo": "Las alas del deseo",
+    "direccion": "Wim Wenders",
+    "sensibilidades": ["Poética y sensorial", "Onírica y simbólica"],
+    "verificacionTMDB": {
+      "titulo": "Wings of Desire"
+    }
+  },
+  {
+    "id": "perfect-days",
+    "tmdbId": 976893,
+    "estreno": 2023,
+    "titulo": "Perfect Days",
+    "direccion": "Wim Wenders",
+    "sensibilidades": ["De lo cotidiano", "Contemplativa"],
+    "portada": {
+      "sensibilidad": "De lo cotidiano",
+      "imagen": "https://image.tmdb.org/t/p/w1280/k4QeFPZrSlvVmzvZDQ7g2ZUn9sV.jpg",
+      "posicion": "center"
+    }
+  },
+  {
+    "id": "tokyo-ga",
+    "tmdbId": 76406,
+    "estreno": 1985,
+    "titulo": "Tokyo-Ga",
+    "direccion": "Wim Wenders",
+    "sensibilidades": ["Contemplativa", "De lo cotidiano"],
+    "verificacionTMDB": {
+      "titulo": "Tokyo-Ga"
+    }
+  },
+  {
+    "id": "pina",
+    "tmdbId": 57276,
+    "estreno": 2011,
+    "titulo": "Pina",
+    "direccion": "Wim Wenders",
+    "sensibilidades": ["Poética y sensorial", "Contemplativa"]
+  },
+  {
+    "id": "la-sal-de-la-tierra",
+    "tmdbId": 265297,
+    "estreno": 2014,
+    "titulo": "La sal de la Tierra",
+    "direccion": "Wim Wenders · Juliano Ribeiro Salgado",
+    "sensibilidades": ["Contemplativa", "Existencial"],
+    "verificacionTMDB": {
+      "titulo": "The Salt of the Earth",
+      "directores": [
+        "Wim Wenders",
+        "Juliano Ribeiro Salgado"
+      ]
+    }
+  },
+  {
+    "id": "in-the-mood-for-love",
+    "tmdbId": 843,
+    "estreno": 2000,
+    "titulo": "In the Mood for Love",
+    "direccion": "Wong Kar-wai",
+    "sensibilidades": ["Poética y sensorial", "Existencial"]
+  },
+  {
+    "id": "chungking-express",
+    "tmdbId": 11104,
+    "estreno": 1994,
+    "titulo": "Chungking Express",
+    "direccion": "Wong Kar-wai",
+    "sensibilidades": ["Poética y sensorial", "De lo cotidiano"]
+  },
+  {
+    "id": "2046",
+    "tmdbId": 844,
+    "estreno": 2004,
+    "titulo": "2046",
+    "direccion": "Wong Kar-wai",
+    "sensibilidades": ["Onírica y simbólica", "Poética y sensorial"]
+  },
+  {
+    "id": "2001-odisea-del-espacio",
+    "tmdbId": 62,
+    "estreno": 1968,
+    "titulo": "2001: Odisea del espacio",
+    "direccion": "Stanley Kubrick",
+    "sensibilidades": ["Contemplativa", "Experimental"],
+    "verificacionTMDB": {
+      "titulo": "2001: A Space Odyssey"
+    }
+  },
+  {
+    "id": "ojos-bien-cerrados",
+    "tmdbId": 345,
+    "estreno": 1999,
+    "titulo": "Ojos bien cerrados",
+    "direccion": "Stanley Kubrick",
+    "sensibilidades": ["Onírica y simbólica", "Existencial"],
+    "verificacionTMDB": {
+      "titulo": "Eyes Wide Shut"
+    }
+  },
+  {
+    "id": "el-resplandor",
+    "tmdbId": 694,
+    "estreno": 1980,
+    "titulo": "El resplandor",
+    "direccion": "Stanley Kubrick",
+    "sensibilidades": ["Onírica y simbólica", "Existencial"],
+    "verificacionTMDB": {
+      "titulo": "The Shining"
+    }
+  },
+  {
+    "id": "la-naranja-mecanica",
+    "tmdbId": 185,
+    "estreno": 1971,
+    "titulo": "La naranja mecánica",
+    "direccion": "Stanley Kubrick",
+    "sensibilidades": ["Experimental", "Onírica y simbólica"],
+    "verificacionTMDB": {
+      "titulo": "A Clockwork Orange"
+    }
+  },
+  {
+    "id": "tres-colores-azul",
+    "tmdbId": 108,
+    "estreno": 1993,
+    "titulo": "Tres colores: Azul",
+    "direccion": "Krzysztof Kieślowski",
+    "sensibilidades": ["Poética y sensorial", "Existencial"],
+    "verificacionTMDB": {
+      "titulo": "Three Colors: Blue"
+    }
+  },
+  {
+    "id": "tres-colores-blanco",
+    "tmdbId": 109,
+    "estreno": 1994,
+    "titulo": "Tres colores: Blanco",
+    "direccion": "Krzysztof Kieślowski",
+    "sensibilidades": ["Existencial", "De lo cotidiano"],
+    "verificacionTMDB": {
+      "titulo": "Three Colors: White"
+    }
+  },
+  {
+    "id": "la-flor",
+    "tmdbId": 423778,
+    "estreno": 2018,
+    "titulo": "La flor",
+    "direccion": "Mariano Llinás",
+    "sensibilidades": ["Experimental", "Poética y sensorial"],
+    "verificacionTMDB": {
+      "estreno": 2019
+    }
+  },
+  {
+    "id": "balnearios",
+    "tmdbId": 255979,
+    "estreno": 2002,
+    "titulo": "Balnearios",
+    "direccion": "Mariano Llinás",
+    "sensibilidades": ["De lo cotidiano", "Experimental"]
+  },
+  {
+    "id": "le-pupille",
+    "tmdbId": 974586,
+    "estreno": 2022,
+    "titulo": "Le pupille",
+    "direccion": "Alice Rohrwacher",
+    "sensibilidades": ["De lo cotidiano", "Onírica y simbólica"]
+  },
+  {
+    "id": "el-espiritu-de-la-colmena",
+    "tmdbId": 4495,
+    "estreno": 1973,
+    "titulo": "El espíritu de la colmena",
+    "direccion": "Víctor Erice",
+    "sensibilidades": ["Onírica y simbólica", "Contemplativa"],
+    "verificacionTMDB": {
+      "titulo": "The Spirit of the Beehive"
+    }
+  },
+  {
+    "id": "bird",
+    "tmdbId": 1128752,
+    "estreno": 2024,
+    "titulo": "Bird",
+    "direccion": "Andrea Arnold",
+    "sensibilidades": ["De lo cotidiano", "Onírica y simbólica"]
+  },
+  {
+    "id": "the-power-of-the-dog",
+    "tmdbId": 600583,
+    "estreno": 2021,
+    "titulo": "The Power of the Dog",
+    "direccion": "Jane Campion",
+    "sensibilidades": ["Existencial", "Poética y sensorial"]
+  },
+  {
+    "id": "la-noche-americana",
+    "tmdbId": 1675,
+    "estreno": 1973,
+    "titulo": "La noche americana",
+    "direccion": "François Truffaut",
+    "sensibilidades": ["De lo cotidiano"],
+    "verificacionTMDB": {
+      "titulo": "Day for Night"
+    }
+  },
+  {
+    "id": "las-playas-de-agnes",
+    "tmdbId": 38879,
+    "estreno": 2008,
+    "titulo": "Las playas de Agnès",
+    "direccion": "Agnès Varda",
+    "sensibilidades": ["Poética y sensorial", "Experimental"],
+    "verificacionTMDB": {
+      "titulo": "The Beaches of Agnès"
+    }
+  },
+  {
+    "id": "nostalgia-de-la-luz",
+    "tmdbId": 72721,
+    "estreno": 2010,
+    "titulo": "Nostalgia de la luz",
+    "direccion": "Patricio Guzmán",
+    "sensibilidades": ["Contemplativa", "Existencial"],
+    "verificacionTMDB": {
+      "titulo": "Nostalgia for the Light"
+    }
+  },
+  {
+    "id": "persona",
+    "tmdbId": 797,
+    "estreno": 1966,
+    "titulo": "Persona",
+    "direccion": "Ingmar Bergman",
+    "sensibilidades": ["Onírica y simbólica", "Experimental"],
+    "portada": {
+      "sensibilidad": "Experimental",
+      "imagen": "/images/fotogramas/persona-portada-flor.jpg",
+      "encuadrePersona": true
+    }
+  },
+  {
+    "id": "suenos",
+    "tmdbId": 12516,
+    "estreno": 1990,
+    "titulo": "Sueños",
+    "direccion": "Akira Kurosawa",
+    "sensibilidades": ["Onírica y simbólica", "Poética y sensorial"],
+    "verificacionTMDB": {
+      "titulo": "Los sueños de Akira Kurosawa"
+    }
+  }
+]

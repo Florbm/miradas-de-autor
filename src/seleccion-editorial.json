@@ -1,0 +1,758 @@
+{
+  "dipticoAcercaDe": [
+    {
+      "id": "paterson",
+      "titulo": "Paterson",
+      "estreno": 2016,
+      "ruta": "images/acerca-de/paterson-cuaderno.jpg",
+      "alt": "Las manos de Paterson sostienen el cuaderno abierto y escriben con una lapicera.",
+      "encuadre": "center 40%",
+      "fuente": "https://www.hankyung.com/article/202511070398i",
+      "credito": "Fotograma de Paterson (2016), fotografía de Frederick Elmes, vía Hankyung (fuente indicada: IMDb)"
+    },
+    {
+      "id": "perfect-days",
+      "titulo": "Perfect Days",
+      "estreno": 2023,
+      "ruta": "images/acerca-de/perfect-days-komorebi.jpg",
+      "alt": "La luz se filtra entre las ramas y las hojas en una fotografía en blanco y negro de Hirayama.",
+      "encuadre": "center 46%",
+      "fuente": "https://www.cined.com/the-quiet-frames-of-perfect-days-depicting-beauty-in-the-mundane/",
+      "credito": "© 2023 MASTER MIND Ltd, vía CineD"
+    }
+  ],
+  "fotogramas": {
+    "2046": {
+      "ruta": "/bpveJQCyjNJtMFilQAxzTmJfrz6.jpg",
+      "color": true
+    },
+    "fallen-angels": {
+      "ruta": "/i4bbJnECdbgb7o12NyHnJa5MUIu.jpg",
+      "color": true
+    },
+    "stalker": {
+      "ruta": "/xhet9FxP6VoRdlBSsfc9FhCsKSW.jpg",
+      "color": true
+    },
+    "paris-texas": {
+      "ruta": "/moTOuNKnM2phZCYPF49Y1Hb7WJj.jpg",
+      "color": true
+    },
+    "el-espejo": {
+      "ruta": "/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg",
+      "color": true
+    },
+    "cuentos-de-tokio": {
+      "ruta": "/jLq0ol1f0ZKXni9R9GsPBcyPrNN.jpg",
+      "color": false
+    },
+    "la-jetee": {
+      "ruta": "/cdx4pTos99ccO90sEcyFEXHdb8X.jpg",
+      "color": false
+    },
+    "tres-colores-rojo": {
+      "ruta": "/xkk7cqXFzY4aCCG5AYWZCFQFbIX.jpg",
+      "color": true
+    },
+    "only-lovers-left-alive": {
+      "ruta": "/k6bG7lNf140QluIMjWF0ehvxQGj.jpg",
+      "color": true
+    },
+    "paterson": {
+      "ruta": "/5Bk7kYSKAuNrxI5BXpDqlsln2P0.jpg",
+      "color": true
+    },
+    "coffee-and-cigarettes": {
+      "ruta": "/AtPCvNJVrngHxpoogQsQkIZBs3D.jpg",
+      "color": false
+    },
+    "the-limits-of-control": {
+      "ruta": "/c2Av25HOoF3hKWGO2MRicHtiqJa.jpg",
+      "color": true
+    },
+    "broken-flowers": {
+      "ruta": "/xTO4x2OyF7TdZ32mVnjzhjslDOd.jpg",
+      "color": true
+    },
+    "las-alas-del-deseo": {
+      "ruta": "/vh2VRlGjFbyXNmEdsiG60Q0JYoV.jpg",
+      "color": false
+    },
+    "perfect-days": {
+      "ruta": "/7WBIaphEm09Z8WFBo85kWGxYYkk.jpg",
+      "color": true
+    },
+    "tokyo-ga": {
+      "ruta": "/g49r83xwdZ0T5ziq4apxRyL5J2n.jpg",
+      "color": true
+    },
+    "pina": {
+      "ruta": "/p6GI3J6CfxhxwYmvHpBtYRVi7iq.jpg",
+      "color": true
+    },
+    "la-sal-de-la-tierra": {
+      "ruta": "/zw5FLEcKq4fWe5OEByumB6ffjr7.jpg",
+      "color": true
+    },
+    "in-the-mood-for-love": {
+      "ruta": "/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "color": true
+    },
+    "chungking-express": {
+      "ruta": "/vuglA60RqvpHK9rIcG8sXaiWw1L.jpg",
+      "color": true
+    },
+    "2001-odisea-del-espacio": {
+      "ruta": "/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "color": true
+    },
+    "ojos-bien-cerrados": {
+      "ruta": "/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg",
+      "color": true
+    },
+    "el-resplandor": {
+      "ruta": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+      "color": true
+    },
+    "la-naranja-mecanica": {
+      "ruta": "/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
+      "color": true
+    },
+    "tres-colores-azul": {
+      "ruta": "/pXvYw0QOPbHJVvwGbZfrSNY2vnB.jpg",
+      "color": true
+    },
+    "tres-colores-blanco": {
+      "ruta": "/b1CVjSYinzm6tx1TGA7c75W8X9k.jpg",
+      "color": true
+    },
+    "la-flor": {
+      "ruta": "/8fylml4dfpIpl5dPP0TGvVGA7eg.jpg",
+      "color": true
+    },
+    "le-pupille": {
+      "ruta": "/aHkjDwtkPkuc88X7FBQuN1EMjis.jpg",
+      "color": true
+    },
+    "bird": {
+      "ruta": "/okwATROX2NrdHXjrwjgT5qcMqNr.jpg",
+      "color": true
+    },
+    "the-power-of-the-dog": {
+      "ruta": "/gAsHuCQMN7mv4uFIvM4ACQ09hPr.jpg",
+      "color": true
+    },
+    "la-noche-americana": {
+      "ruta": "/6MbFN88F27WvGC9WhAXq5KUIgTj.jpg",
+      "color": true
+    },
+    "las-playas-de-agnes": {
+      "ruta": "/n0PL4yj2aLLyitz3V71GGVT5Izl.jpg",
+      "color": true
+    },
+    "persona": {
+      "ruta": "/wnjyGVmSI7idoRsFbSqFh8FdtaQ.jpg",
+      "color": false
+    },
+    "suenos": {
+      "ruta": "/d2o8LU0EAjvkZVJkTMfyjiva42F.jpg",
+      "color": true
+    },
+    "el-espiritu-de-la-colmena": {
+      "ruta": "/4vbL72K9uVaMLhnvmdg1So7kqex.jpg",
+      "color": true
+    },
+    "nostalgia-de-la-luz": {
+      "ruta": "/pLQJYtzDpKwMBitWm6X3Jn8kJli.jpg",
+      "color": true
+    },
+    "balnearios": {
+      "ruta": "/l20Ync88qQEldfGMnoEnl1UscpB.jpg",
+      "color": true,
+      "fuente": "https://cinenacional.com/pelicula/balnearios"
+    }
+  },
+  "biografias": {
+    "1632": {
+      "texto": "Robby Müller se formó en la Academia de Cine de los Países Bajos y comenzó a colaborar con Wim Wenders a fines de los sesenta. Fue director de fotografía de Paris, Texas, trabajó con Jim Jarmusch en Down by Law y Dead Man, y con Lars von Trier en Breaking the Waves y Dancer in the Dark.",
+      "fuente": "https://www.robbymullerarchive.com/about"
+    },
+    "2303": {
+      "texto": "Para preparar Paris, Texas, Wim Wenders recorrió el oeste de Estados Unidos con una cámara de formato medio, buscando lugares y fotografiando el paisaje antes del rodaje. Décadas más tarde, al filmar Perfect Days en Tokio, encontró con el actor Kōji Yakusho y el director de fotografía Franz Lustig una manera de ajustar las tomas con gestos mínimos, aun cuando conversaban a través de un intérprete.",
+      "fuente": "https://www.wim-wenders.com/photo/written-in-the-west/",
+      "fuenteAdicional": "https://www.festival-cannes.com/en/2023/perfect-days-interview-with-wim-wenders/"
+    },
+    "9957": {
+      "texto": "Jean-César Chiabaut se graduó en la École Louis-Lumière en 1953 y fue asistente de Sacha Vierny en Hiroshima mon amour. Más tarde trabajó como operador de cámara para Robert Bresson en Mouchette y Al azar de Baltasar, y enseñó en Louis-Lumière y La Fémis.",
+      "fuente": "https://sntpct.fr/2026/11/09/hommage-a-jean-cesar-chiabaut/"
+    },
+    "1345865": {
+      "texto": "Jean-Baptiste Morin trabajó en cámara y montaje para Las playas de Agnès, de Agnès Varda. También montó Americano (2011), el primer largometraje dirigido por Mathieu Demy.",
+      "fuente": "https://www.cramesdelabobine.org/IMG/pdf/dp/americano_dp.pdf#page=18",
+      "fuenteAdicional": "https://www.cinematheque.fr/film/106448.html"
+    },
+    "1380468": {
+      "texto": "Hugo Barbier compartió la dirección de fotografía de La sal de la Tierra con Juliano Ribeiro Salgado. También figura como responsable de estereografía en Pourquoi j’ai pas mangé mon père, la película de animación de Jamel Debbouze.",
+      "fuente": "https://www.festival-cannes.com/en/f/the-salt-of-the-earth/",
+      "fuenteAdicional": "https://medias.unifrance.org/medias/20/43/142100/presse/pourquoi-j-ai-pas-mange-mon-pere-dossier-de-presse-francais.pdf#page=24"
+    },
+    "2165945": {
+      "texto": "Keri Putnam ocupó cargos de producción en HBO y Miramax antes de dirigir el Sundance Institute entre 2010 y 2021. En Sundance supervisó programas de apoyo al cine independiente, además del festival.",
+      "fuente": "https://adwhiteprofessors.cornell.edu/professors-at-large/keri-putnam/"
+    },
+    "2289916": {
+      "texto": "Cassis Birgit Staudt trabajó en la producción de Coffee and Cigarettes, de Jim Jarmusch. Se formó en música en Hamburgo y en Juilliard, y compuso el tema principal del documental Ferry Tales.",
+      "fuente": "https://www.cassisb.com/bio"
+    },
+    "2332973": {
+      "texto": "Alain Sakot trabajó como operador de cámara en Las playas de Agnès, de Agnès Varda. También dirigió Vendre différemment, un documental conservado en el catálogo de la Bibliothèque nationale de France.",
+      "fuente": "https://catalogue.bnf.fr/ark:/12148/cb383471719",
+      "fuenteAdicional": "https://www.cinematheque.fr/film/106448.html"
+    }
+  },
+  "retratos": {
+    "43387": {
+      "ruta": "/images/retratos/joshua-astrachan.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Telefilm_Canada_Features_Comedy_Lab_2011.jpg",
+      "credito": "Canadian Film Centre",
+      "licencia": "CC BY 2.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "58697": {
+      "ruta": "/images/retratos/tanya-seghatchian.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Tanya_Seghatchian.jpg",
+      "credito": "Joan Hernandez Mir",
+      "licencia": "CC BY 2.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "552001": {
+      "ruta": "/images/retratos/yuharu-atsuta.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Y%C5%ABharu_Atsuta.jpg",
+      "credito": "Kinema Junpō-sha",
+      "licencia": "Dominio público",
+      "enlaceLicencia": "https://commons.wikimedia.org/wiki/File:Y%C5%ABharu_Atsuta.jpg"
+    },
+    "1029114": {
+      "ruta": "/images/retratos/carlo-cresto-dina.jpg",
+      "fuente": "https://www.flickr.com/photos/62149466@N08/15362431968",
+      "credito": "connect.euranet",
+      "licencia": "CC BY-SA 2.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "encuadre": {
+        "posicion": "13% center",
+        "escala": 2.2,
+        "origen": "center 79%"
+      }
+    },
+    "1257452": {
+      "ruta": "/images/retratos/chloe-smith.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Chloe_Smith_CNZM_(cropped).jpg",
+      "credito": "Government House (Nueva Zelanda)",
+      "licencia": "CC0",
+      "enlaceLicencia": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "1352205": {
+      "ruta": "/images/retratos/david-rosier.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:C%C3%A9sars_2015_12.jpg",
+      "credito": "Georges Biard",
+      "licencia": "CC BY-SA 3.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "1478167": {
+      "ruta": "/images/retratos/mia-bays.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Mia_Bays_at_2026_SXSW_London_03.jpg",
+      "credito": "DavidPMaynard",
+      "licencia": "CC BY-SA 4.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "1507471": {
+      "ruta": "/images/retratos/len-blavatnik.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Leonard_Blavatnik,_February_2018_(4568)_(cropped).jpg",
+      "credito": "Mark Neyman / GPO",
+      "licencia": "CC BY-SA 3.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "1516842": {
+      "ruta": "/images/retratos/christine-strobl.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Re-publica_23_-_Tag_2_(52954599422).jpg",
+      "credito": "Jan Zappner / re:publica",
+      "licencia": "CC BY-SA 2.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "encuadre": {
+        "posicion": "60% center",
+        "escala": 1.7,
+        "origen": "center 40%"
+      }
+    },
+    "2165945": {
+      "ruta": "/images/retratos/keri-putnam.jpg",
+      "fuente": "https://www.flickr.com/photos/83699771@N00/16228834938",
+      "credito": "PunkToad",
+      "licencia": "CC BY 2.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "2289916": {
+      "ruta": "/images/retratos/cassis-birgit-staudt.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Fest_der_Agrawende_2026_(55062550727).jpg",
+      "credito": "Heinrich-Böll-Stiftung",
+      "licencia": "CC BY-SA 4.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "3160468": {
+      "ruta": "/images/retratos/michael-dalto.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Michael_D%27Alto_at_the_2024_Toronto_International_Film_Festival.jpg",
+      "credito": "John Sears",
+      "licencia": "CC BY-SA 4.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "4045000": {
+      "ruta": "/images/retratos/koji-yanai.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Yanai_Koji_from_%22Perfect_Days%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_(53347236147).jpg",
+      "credito": "Dick Thomas Johnson",
+      "licencia": "CC BY 2.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "fotogramasPorPersona": {
+    "2303": {
+      "peliculaId": "paris-texas",
+      "ruta": "/fWrq3u16gaBJ6nYNWcR3XaOhQPq.jpg",
+      "alt": "Jane iluminada en la cabina y Travis en penumbra, separados por el vidrio",
+      "credito": "Dirección de fotografía: Robby Müller",
+      "fuente": "https://wimwendersstiftung.de/en/film/paris-texas-en/"
+    }
+  },
+  "tripticos": {
+    "2046": [
+      {
+        "ruta": "/yu81JgyhfrilG6Ax0ajnh8utuPc.jpg"
+      },
+      {
+        "ruta": "/h3JAMIeywbzobkhu2rt3mQAwRR1.jpg"
+      },
+      {
+        "ruta": "/bpveJQCyjNJtMFilQAxzTmJfrz6.jpg"
+      }
+    ],
+    "fallen-angels": [
+      {
+        "ruta": "/lInQVVbPjKFGX7GDcxNMXALy2Y4.jpg"
+      },
+      {
+        "ruta": "/vX784AqjFn9fM6MQ8rl8zT6926q.jpg"
+      },
+      {
+        "ruta": "/i4bbJnECdbgb7o12NyHnJa5MUIu.jpg"
+      }
+    ],
+    "stalker": [
+      {
+        "ruta": "/6yrbWzzrPp7pwz6zHdifspJk8t3.jpg"
+      },
+      {
+        "ruta": "/xhet9FxP6VoRdlBSsfc9FhCsKSW.jpg"
+      },
+      {
+        "ruta": "/mCilWem3lYS16WcE5Idje5Q4lIM.jpg"
+      }
+    ],
+    "paris-texas": [
+      {
+        "ruta": "/images/fotogramas/paris-texas-vias.jpg",
+        "alt": "Travis camina por las vías en el desierto",
+        "fuente": "https://wimwendersstiftung.de/en/film/paris-texas-en/",
+        "encuadre": "50% 58%"
+      },
+      {
+        "ruta": "/images/fotogramas/paris-texas-retrovisor.jpg",
+        "alt": "La mirada de Travis en el retrovisor, sobre la carretera",
+        "fuente": "https://wimwendersstiftung.de/en/film/paris-texas-en/",
+        "encuadre": "50% 36%"
+      },
+      {
+        "ruta": "/images/fotogramas/paris-texas-jane.jpg",
+        "alt": "Jane vuelve la mirada con su suéter rojo",
+        "fuente": "https://wimwendersstiftung.de/en/film/paris-texas-en/",
+        "encuadre": "77% center"
+      }
+    ],
+    "el-espejo": [
+      {
+        "ruta": "/peEk7ivdXdvxx3EPsHcZcQJg7uf.jpg"
+      },
+      {
+        "ruta": "/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg"
+      },
+      {
+        "ruta": "/eSZZiDs6Y6dIt5BFNi1Sg3vvSVS.jpg"
+      }
+    ],
+    "cuentos-de-tokio": [
+      {
+        "ruta": "/sOgLjjfrI7v25KNtardkqQJXidp.jpg"
+      },
+      {
+        "ruta": "/9vhdNS6ZWtR2IIHsW8C87kvj2bQ.jpg"
+      },
+      {
+        "ruta": "/yyDtzhEisQrVflYoqNYCro33WNN.jpg"
+      }
+    ],
+    "la-jetee": [
+      {
+        "ruta": "/iiCOk2Y0661bdmquM2FLG6u7zrI.jpg"
+      },
+      {
+        "ruta": "/4Gil8dkZpbyJSDBJksWVGtDubg0.jpg"
+      },
+      {
+        "ruta": "/cdx4pTos99ccO90sEcyFEXHdb8X.jpg"
+      }
+    ],
+    "tres-colores-rojo": [
+      {
+        "ruta": "/88HAPCIgQ4Bd20hJKwwwsKjCNxs.jpg"
+      },
+      {
+        "ruta": "/xkk7cqXFzY4aCCG5AYWZCFQFbIX.jpg"
+      },
+      {
+        "ruta": "/mMg4GMSPk4zjb3s6NSNPTriywJX.jpg"
+      }
+    ],
+    "only-lovers-left-alive": [
+      {
+        "ruta": "/q2mEmKKlIS1YqC2makP63BHJaDv.jpg"
+      },
+      {
+        "ruta": "/AcgyJjkklct2gSGozj8LUtZg6Jf.jpg"
+      },
+      {
+        "ruta": "/k6bG7lNf140QluIMjWF0ehvxQGj.jpg"
+      }
+    ],
+    "paterson": [
+      {
+        "ruta": "/oi2UesWz5LqWsFf0hXasQwWhSbe.jpg"
+      },
+      {
+        "ruta": "/hrw1DKnV8HItvPjhGe6Wih3SJWJ.jpg"
+      },
+      {
+        "ruta": "/an0vyvhsorgjLZZ6F7NzxiHcn2W.jpg"
+      }
+    ],
+    "coffee-and-cigarettes": [
+      {
+        "ruta": "/AtPCvNJVrngHxpoogQsQkIZBs3D.jpg"
+      },
+      {
+        "ruta": "/7dJjAnQFTVDXsLFTVKjRFCsuBH3.jpg"
+      },
+      {
+        "ruta": "/2HIjLcMmfNaZH0uzbMQeEOmUrh1.jpg"
+      }
+    ],
+    "the-limits-of-control": [
+      {
+        "ruta": "/c2Av25HOoF3hKWGO2MRicHtiqJa.jpg"
+      },
+      {
+        "ruta": "/hcovHMO8K5jBRF1VyqqvDxYmF73.jpg"
+      },
+      {
+        "ruta": "/lrcQwWafAwOzrGdQnuXYTpkacbz.jpg"
+      }
+    ],
+    "broken-flowers": [
+      {
+        "ruta": "/s6NHbciO6HQ8otX4CZptyuKA0Hc.jpg"
+      },
+      {
+        "ruta": "/5XXMjeWSr9PQVM9AI3zCQbALIcw.jpg"
+      },
+      {
+        "ruta": "/lW6rSG1a21EO1JVS2qbfZ3Otqy7.jpg"
+      }
+    ],
+    "las-alas-del-deseo": [
+      {
+        "ruta": "/vh2VRlGjFbyXNmEdsiG60Q0JYoV.jpg"
+      },
+      {
+        "ruta": "/jhyik5SClFgTSd7OFDOQKvKc0hF.jpg"
+      },
+      {
+        "ruta": "/wsBSyXpvYmLLmsKuwpqWr0lbhHB.jpg"
+      }
+    ],
+    "perfect-days": [
+      {
+        "ruta": "/k4QeFPZrSlvVmzvZDQ7g2ZUn9sV.jpg"
+      },
+      {
+        "ruta": "/1Zjotce1VVmOYJBDP2buoZJBJRf.jpg"
+      },
+      {
+        "ruta": "/dDdmbg3Vb80OK7Flh0uipJLyslr.jpg"
+      }
+    ],
+    "tokyo-ga": [
+      {
+        "ruta": "/4J2CLCFgdLfeONNeihaM3xwxCc2.jpg"
+      },
+      {
+        "ruta": "/xDUE8hr6lQkCLg1mSUkbSo3KeGi.jpg"
+      },
+      {
+        "ruta": "/ckrjsrO9WwJldtvqbHZ2KuS5V0j.jpg"
+      }
+    ],
+    "pina": [
+      {
+        "ruta": "/od7Ap73phhki8KHmlECY082ZOiz.jpg"
+      },
+      {
+        "ruta": "/ybcu1xPNPPU9Neq3mLAv1YiEw6m.jpg"
+      },
+      {
+        "ruta": "/p6GI3J6CfxhxwYmvHpBtYRVi7iq.jpg"
+      }
+    ],
+    "la-sal-de-la-tierra": [
+      {
+        "ruta": "/zw5FLEcKq4fWe5OEByumB6ffjr7.jpg"
+      },
+      {
+        "ruta": "/lqtzWKCpejXdKb22cav5bB6MqSR.jpg"
+      },
+      {
+        "ruta": "/ra4I6ZOycym56wfXdBp66hg9bju.jpg"
+      }
+    ],
+    "in-the-mood-for-love": [
+      {
+        "ruta": "/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg"
+      },
+      {
+        "ruta": "/2USUGY484L6sUkjeD1Y0rG8uRC9.jpg"
+      },
+      {
+        "ruta": "/4JevqhhdW38aOUjCvSUDx568Ty2.jpg"
+      }
+    ],
+    "chungking-express": [
+      {
+        "ruta": "/zToFuGe2hV3XuTDQLCAsQqmWoWk.jpg"
+      },
+      {
+        "ruta": "/u76U7t1v5pulSr8XOEZ4W41xN1x.jpg"
+      },
+      {
+        "ruta": "/vuglA60RqvpHK9rIcG8sXaiWw1L.jpg"
+      }
+    ],
+    "2001-odisea-del-espacio": [
+      {
+        "ruta": "/yfnDgz3Kiv0IkdujrFRh1vcd7Yu.jpg"
+      },
+      {
+        "ruta": "/vCkC4lHpJZNVUGzdWAF09UKK8by.jpg"
+      },
+      {
+        "ruta": "/spoZUN4X1KiOc5S0plOyGAXLNtb.jpg"
+      }
+    ],
+    "ojos-bien-cerrados": [
+      {
+        "ruta": "/nIytsYeL1wvUYz13fMH83qBvkI2.jpg"
+      },
+      {
+        "ruta": "/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg"
+      },
+      {
+        "ruta": "/gCCaVhcsNh8Ni4ne0k6nNcr5PHZ.jpg"
+      }
+    ],
+    "el-resplandor": [
+      {
+        "ruta": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg"
+      },
+      {
+        "ruta": "/hWbC1ix65Ln7GySSvt6oe31A9GY.jpg"
+      },
+      {
+        "ruta": "/mmd1HnuvAzFc4iuVJcnBrhDNEKr.jpg"
+      }
+    ],
+    "la-naranja-mecanica": [
+      {
+        "ruta": "/3w2v0iNPPNeIKOV5wu1NU1DDHHy.jpg"
+      },
+      {
+        "ruta": "/pvNswKh0zxEApo0Gz4Bf0RwVzIw.jpg"
+      },
+      {
+        "ruta": "/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg"
+      }
+    ],
+    "tres-colores-azul": [
+      {
+        "ruta": "/pXvYw0QOPbHJVvwGbZfrSNY2vnB.jpg"
+      },
+      {
+        "ruta": "/keuLr5bkV2LHc2up6T2nXzcUgdC.jpg"
+      },
+      {
+        "ruta": "/y9N5tFCxCi2AIedOhU3OrVMfL2d.jpg"
+      }
+    ],
+    "tres-colores-blanco": [
+      {
+        "ruta": "/pOJ1RwJc2sMts10kEl5wWMqlEqS.jpg"
+      },
+      {
+        "ruta": "/yOpNvGSsT0YECuhhrlGBLIshh0u.jpg"
+      },
+      {
+        "ruta": "/brWfiEU6rM4iOF5V44oGaRK6TtN.jpg"
+      }
+    ],
+    "la-flor": [
+      {
+        "ruta": "/zhagcHPysZGgDHT6A3ZhpS9KF3R.jpg"
+      },
+      {
+        "ruta": "/iasdbESX8elkkpkeq3IBp29MEnM.jpg"
+      },
+      {
+        "ruta": "/8fylml4dfpIpl5dPP0TGvVGA7eg.jpg"
+      }
+    ],
+    "balnearios": [
+      {
+        "ruta": "/images/fotogramas/balnearios-veleta.jpg",
+        "alt": "Veleta en forma de pez sobre un paisaje costero",
+        "fuente": "https://archives.cinemadureel.org/en/film/balnearios-2/"
+      },
+      {
+        "ruta": "/images/fotogramas/balnearios-playa.jpg",
+        "alt": "Dos bañistas caminan por la playa",
+        "fuente": "https://www.educ.ar/recursos/120055/balnearios-trailer",
+        "encuadre": "center"
+      },
+      {
+        "ruta": "/images/fotogramas/balnearios-olas.jpg",
+        "alt": "Una bañista sentada en el agua mientras llega una ola",
+        "fuente": "https://www.educ.ar/recursos/120055/balnearios-trailer",
+        "encuadre": "center"
+      }
+    ],
+    "le-pupille": [
+      {
+        "ruta": "/aHkjDwtkPkuc88X7FBQuN1EMjis.jpg"
+      },
+      {
+        "ruta": "/7D3c0FAiQxAaUBdp2B2yKBRwhwA.jpg"
+      },
+      {
+        "ruta": "/uaGkNqTDbb5exfvIOUWbSLGBXi4.jpg"
+      }
+    ],
+    "el-espiritu-de-la-colmena": [
+      {
+        "ruta": "/vbfKOX7F1vMl9wwFes0tC4chlpR.jpg"
+      },
+      {
+        "ruta": "/nXkKHWrq9xVPA1VNgwoQePdXuC1.jpg"
+      },
+      {
+        "ruta": "/4vbL72K9uVaMLhnvmdg1So7kqex.jpg"
+      }
+    ],
+    "bird": [
+      {
+        "ruta": "/wwtZN9fy6BaFguj6wGPV0ZtCLHD.jpg"
+      },
+      {
+        "ruta": "/drwSgziboMlleVSMOfhJuIciOeN.jpg"
+      },
+      {
+        "ruta": "/lgjfYR4pWHmHPmDkBtYngqo7HYF.jpg"
+      }
+    ],
+    "the-power-of-the-dog": [
+      {
+        "ruta": "/45NaUHojRMGVn54AjoyxVWsMx03.jpg"
+      },
+      {
+        "ruta": "/mbQ2WnKnCUwhfk6q72m5la5wiNx.jpg"
+      },
+      {
+        "ruta": "/1BfE1b04uNmuo3f71hfRDEy81im.jpg"
+      }
+    ],
+    "la-noche-americana": [
+      {
+        "ruta": "/6MbFN88F27WvGC9WhAXq5KUIgTj.jpg"
+      },
+      {
+        "ruta": "/vdzkfWVEkRl61syTfUkO1o9mWsZ.jpg"
+      },
+      {
+        "ruta": "/8W1vQKlFyxfGaPLZPgSNjpB6iOT.jpg"
+      }
+    ],
+    "las-playas-de-agnes": [
+      {
+        "ruta": "/vRy6X4vzCzhMbLpi20BCfhefy0S.jpg"
+      },
+      {
+        "ruta": "/n0PL4yj2aLLyitz3V71GGVT5Izl.jpg"
+      },
+      {
+        "ruta": "/j2ljxq8x8DeUdl9icQAewXd7GwQ.jpg"
+      }
+    ],
+    "nostalgia-de-la-luz": [
+      {
+        "ruta": "/images/fotogramas/nostalgia-cementerio.jpg",
+        "alt": "Cruces en el desierto de Atacama",
+        "fuente": "https://newwavefilms.co.uk/films/nostalgia-for-the-light/",
+        "encuadre": "center"
+      },
+      {
+        "ruta": "/pLQJYtzDpKwMBitWm6X3Jn8kJli.jpg"
+      },
+      {
+        "ruta": "/images/fotogramas/nostalgia-retrato.jpg",
+        "alt": "Retrato de una mujer sentada en el desierto",
+        "fuente": "https://newwavefilms.co.uk/films/nostalgia-for-the-light/",
+        "encuadre": "center"
+      }
+    ],
+    "persona": [
+      {
+        "ruta": "/t3qilCLgADBaVMTD7VxLlpxzgw7.jpg"
+      },
+      {
+        "ruta": "/sj2aZDetPE8RoOCAm5QJitCNfLr.jpg"
+      },
+      {
+        "ruta": "/images/fotogramas/persona-portada.jpg",
+        "alt": "Alma y Elisabet con los rostros superpuestos"
+      }
+    ],
+    "suenos": [
+      {
+        "ruta": "/tl7BDgD7uOLyoiCaHaWjdpVylXT.jpg"
+      },
+      {
+        "ruta": "/d2o8LU0EAjvkZVJkTMfyjiva42F.jpg"
+      },
+      {
+        "ruta": "/1La7x5ker41ZWUu4PJCWTBI5xxS.jpg"
+      }
+    ]
+  }
+}
